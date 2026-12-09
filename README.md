@@ -20,14 +20,14 @@
 
 ## Projects | پروژه‌ها
 
+- **[Defensive Log Analyzer](https://github.com/salehgovashiri88-alt/defensive-log-analyzer)** — A dependency-free Apache/Nginx log analyzer with status summaries, ranked clients and paths, repeated 401/403 review signals, and JSON output.  
+  تحلیل‌گر بدون وابستگی لاگ Apache/Nginx با خلاصهٔ وضعیت‌ها، رتبه‌بندی IPها و مسیرها، نمایش خطاهای تکراری 401/403 و خروجی JSON.
+
 - **[Port Scanner](https://github.com/salehgovashiri88-alt/port-scanner)** — A learning tool for checking a chosen range of TCP ports on an authorized host. Includes input validation, tests, and usage notes.  
   ابزار آموزشی برای بررسی بازه‌ای از پورت‌های TCP روی میزبان مجاز؛ همراه با اعتبارسنجی ورودی، آزمون و راهنمای استفاده.
 
 - **[Password Checker](https://github.com/salehgovashiri88-alt/password-checker)** — Local password-guessability feedback powered by zxcvbn. It does not store or transmit the entered value.  
   ارزیابی محلیِ حدس‌پذیری گذرواژه با zxcvbn؛ مقدار واردشده ذخیره یا ارسال نمی‌شود.
-
-- **[Defensive Log Analyzer](https://github.com/salehgovashiri88-alt/defensive-log-analyzer)** — A dependency-free Apache/Nginx log analyzer with status summaries, ranked clients and paths, repeated 401/403 review signals, and JSON output.  
-  تحلیل‌گر بدون وابستگی لاگ Apache/Nginx با خلاصهٔ وضعیت‌ها، رتبه‌بندی IPها و مسیرها، نمایش خطاهای تکراری 401/403 و خروجی JSON.
 
 ## Current focus | تمرکز فعلی
 
