@@ -14,34 +14,29 @@
 
 ## About me | دربارهٔ من
 
-**EN** — I am a cybersecurity student from Kerman, Iran. I am building my foundations in Python, TCP/IP networking, and Linux, and exploring ethical security testing in authorized lab environments. My long-term goal is to become a security professional.
+**EN** — I am a cybersecurity student from Kerman, Iran. I am building practical foundations in Python, networking, and Linux through small, documented projects. I practice security only in systems and labs where I have permission. My long-term goal is to grow into a security professional and, over time, a CISO.
 
-**فارسی** — من دانشجوی امنیت سایبری از کرمان هستم. در حال تقویت پایه‌هایم در Python، شبکه‌های TCP/IP و Linux هستم و آزمون امنیتی اخلاقی را در محیط‌های مجاز یاد می‌گیرم. هدف بلندمدتم فعالیت حرفه‌ای در حوزهٔ امنیت است.
-
-## Current focus | تمرکز فعلی
-
-- Python fundamentals and small security-learning tools
-- مبانی Python و ساخت ابزارهای کوچک آموزشی در حوزهٔ امنیت
-- Networking fundamentals: TCP/IP and ports
-- مبانی شبکه: TCP/IP و پورت‌ها
-- Linux command line and system fundamentals
-- خط فرمان Linux و مبانی سیستم‌عامل
-- Safe, permission-based security practice
-- تمرین امنیتی ایمن و فقط با مجوز
+**فارسی** — من دانشجوی امنیت سایبری از کرمان هستم و با پروژه‌های کوچک و مستند، پایه‌های عملی خودم را در Python، شبکه و Linux تقویت می‌کنم. فقط روی سیستم‌ها و محیط‌های تمرینی مجاز فعالیت امنیتی انجام می‌دهم. هدف بلندمدتم پیشرفت در مسیر حرفه‌ای امنیت و در آینده رسیدن به جایگاه CISO است.
 
 ## Projects | پروژه‌ها
 
-### [Port Scanner](https://github.com/salehgovashiri88-alt/port-scanner)
-A small Python learning project that checks TCP ports on a host. Use it only on systems you own or have explicit permission to test.
+- **[Port Scanner](https://github.com/salehgovashiri88-alt/port-scanner)** — A learning tool for checking a chosen range of TCP ports on an authorized host. Includes input validation, tests, and usage notes.  
+  ابزار آموزشی برای بررسی بازه‌ای از پورت‌های TCP روی میزبان مجاز؛ همراه با اعتبارسنجی ورودی، آزمون و راهنمای استفاده.
 
-یک پروژهٔ آموزشی کوچک با Python برای بررسی پورت‌های TCP یک میزبان. فقط روی سیستم‌های خودت یا سیستم‌هایی که برای آزمودنشان مجوز صریح داری استفاده کن.
+- **[Password Checker](https://github.com/salehgovashiri88-alt/password-checker)** — Local password-guessability feedback powered by zxcvbn. It does not store or transmit the entered value.  
+  ارزیابی محلیِ حدس‌پذیری گذرواژه با zxcvbn؛ مقدار واردشده ذخیره یا ارسال نمی‌شود.
 
-## Learning goals | هدف‌های یادگیری
+- **[Defensive Log Analyzer](https://github.com/salehgovashiri88-alt/defensive-log-analyzer)** — A dependency-free tool for summarizing Apache/Nginx access logs and highlighting repeated HTTP 401/403 responses for review.  
+  ابزاری بدون وابستگی جانبی برای خلاصه‌کردن لاگ دسترسی Apache/Nginx و نشان‌دادن تکرار پاسخ‌های 401/403 جهت بررسی.
 
-- Improve Python and networking through documented, testable projects.
-- تقویت Python و شبکه با پروژه‌های مستند و قابل‌آزمایش.
-- Learn Linux and web security fundamentals in legal practice environments.
-- یادگیری مبانی Linux و امنیت وب در محیط‌های تمرینی قانونی.
+## Current focus | تمرکز فعلی
+
+- Python fundamentals, readable code, and unit testing
+- مبانی Python، کدنویسی خوانا و آزمون واحد
+- TCP/IP networking and Linux fundamentals
+- مبانی شبکه‌های TCP/IP و Linux
+- Defensive security and authorized practice labs
+- امنیت دفاعی و محیط‌های تمرینی مجاز
 
 ## Contact | ارتباط
 
@@ -50,4 +45,4 @@ A small Python learning project that checks TCP ports on a host. Use it only on 
 
 ---
 
-<sub>Skills listed here reflect my current learning path; I will add tools and topics as I gain hands-on experience. | مهارت‌های این صفحه مسیر یادگیری فعلی من را نشان می‌دهند و با کسب تجربهٔ عملی، موارد جدید را اضافه می‌کنم.</sub>
+<sub>These projects are learning work in progress. I will update this profile as I build and document more practical experience. | این پروژه‌ها بخشی از مسیر یادگیری من هستند و با ساخت و مستندسازی تجربه‌های عملی، پروفایل را به‌روز می‌کنم.</sub>
