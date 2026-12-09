@@ -26,8 +26,8 @@
 - **[Password Checker](https://github.com/salehgovashiri88-alt/password-checker)** — Local password-guessability feedback powered by zxcvbn. It does not store or transmit the entered value.  
   ارزیابی محلیِ حدس‌پذیری گذرواژه با zxcvbn؛ مقدار واردشده ذخیره یا ارسال نمی‌شود.
 
-- **[Defensive Log Analyzer](https://github.com/salehgovashiri88-alt/defensive-log-analyzer)** — A dependency-free tool for summarizing Apache/Nginx access logs and highlighting repeated HTTP 401/403 responses for review.  
-  ابزاری بدون وابستگی جانبی برای خلاصه‌کردن لاگ دسترسی Apache/Nginx و نشان‌دادن تکرار پاسخ‌های 401/403 جهت بررسی.
+- **[Defensive Log Analyzer](https://github.com/salehgovashiri88-alt/defensive-log-analyzer)** — A dependency-free Apache/Nginx log analyzer with status summaries, ranked clients and paths, repeated 401/403 review signals, and JSON output.  
+  تحلیل‌گر بدون وابستگی لاگ Apache/Nginx با خلاصهٔ وضعیت‌ها، رتبه‌بندی IPها و مسیرها، نمایش خطاهای تکراری 401/403 و خروجی JSON.
 
 ## Current focus | تمرکز فعلی
 
